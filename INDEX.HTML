@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+</head>
+<body>
+    <P id="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat itaque beatae ut soluta, assumenda hic nostrum tenetur culpa esse, fuga vero quaerat voluptates odit suscipit dolorem rerum quo eligendi dolore?
+    </P>
+    <button id="btn">click to hide</button>
+    <button id="showbtn">click to show</button>
+
+    <script>
+document.getElementById('para').style.display="none";
+$(document).ready(function(){
+
+$('#btn').click(function(){
+  $('#para').hide();
+})
+
+});
+
+$(document).ready(function(){
+
+$('#showbtn').click(function(){
+  $('#para').show();
+})
+
+})
+    </script>
+</body>
+</html>
